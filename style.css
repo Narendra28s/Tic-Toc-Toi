@@ -1,0 +1,196 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    text-align: center;
+    background-color: #294d5a;
+}
+h1{
+    color: aliceblue;
+}
+.container{
+    height: 70vh;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+#box{
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.1);
+    font-size: 8vmin;
+    font-weight: 500;
+    background-color: #ffffc7;
+}
+#box:hover{
+    cursor: pointer;
+    background-color: #fafae3;
+
+}
+#reset-game{
+    padding: 1rem;
+    background-color: #191919;
+    color: white;
+    border-radius: 1rem;
+    border: none;
+    transition: background 1.5s ease;
+    font-size: 1.25rem;
+    animation: colorChange 4s infinite;
+
+}
+#reset-game:hover{
+    background-color: #40b9e1 ;
+    color:rgb(255, 255, 255) ;
+    cursor: pointer;
+}
+#new-game{
+     padding: 1rem;
+    background-color: #191919;
+    color: white;
+    border-radius: 1rem;
+    border: none;
+     transition: background 1.5s ease;
+     font-size: 1.25rem;
+    animation: colorChange 4s infinite;
+}
+#new-game:hover{
+    cursor: pointer;
+    background-color:rgb(225, 76, 76) ;
+    color: rgb(255, 255, 255);
+}
+#msg{
+    font-size: 5vmin;
+    color: #ffffc7 ;
+}
+.msg_container{
+    height: 110vmin;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 4rem;
+}
+.hide{
+    display: none;
+}
+@keyframes colorChange{
+    0% { color : red;}
+    25% { color : orange;}
+    50% { color : yellow;}
+    75% { color :aliceblue;}
+    100% { color : rgb(255, 68, 68);}
+}
+.colorful{
+    font-size: 2rem;
+    animation: colorChange 4s infinite;
+}
+
+/* ============================= */
+/* RESPONSIVE DESIGN */
+/* ============================= */
+
+/* Small devices (phones ≤ 480px) */
+@media (max-width: 480px) {
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    .container {
+        height: auto;
+        padding: 1rem;
+    }
+
+    .game {
+        height: 90vmin;
+        width: 90vmin;
+        gap: 2vmin;
+    }
+
+    #box {
+        height: 26vmin;
+        width: 26vmin;
+        font-size: 10vmin;
+    }
+
+    #reset-game,
+    #new-game {
+        font-size: 1rem;
+        padding: 0.8rem;
+        margin-top: 1rem;
+    }
+
+    #msg {
+        font-size: 7vmin;
+        padding: 0 1rem;
+    }
+
+    .msg_container {
+        height: auto;
+        gap: 2rem;
+        padding: 2rem 1rem;
+    }
+}
+
+
+/* Medium devices (tablets ≤ 768px) */
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 2.2rem;
+    }
+
+    .game {
+        height: 75vmin;
+        width: 75vmin;
+    }
+
+    #box {
+        height: 22vmin;
+        width: 22vmin;
+        font-size: 9vmin;
+    }
+
+    #reset-game,
+    #new-game {
+        font-size: 1.1rem;
+        padding: 0.9rem 1.2rem;
+    }
+
+    #msg {
+        font-size: 6vmin;
+    }
+}
+
+
+/* Large devices (desktops ≥ 1024px) */
+@media (min-width: 1024px) {
+
+    h1 {
+        font-size: 3rem;
+    }
+
+    .game {
+        height: 60vmin;
+        width: 60vmin;
+    }
+
+    #box {
+        height: 18vmin;
+        width: 18vmin;
+        font-size: 8vmin;
+    }
+}
